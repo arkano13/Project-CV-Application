@@ -1,0 +1,21 @@
+.buttons {
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.save {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.edit {
+  background-color: #2196F3;
+  color: white;
+}
+
+.buttons:hover {
+  opacity: 0.85;
+}

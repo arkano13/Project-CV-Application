@@ -1,0 +1,101 @@
+/* Importar la fuente desde Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+/* Aplicar la fuente a todo el contenedor de las cards */
+.cards-section {
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;           
+  max-width: 500px;    
+  margin: 40px auto;   
+  padding: 30px;
+  background: linear-gradient(145deg, #ffffff, #e6f0ff); 
+  border-radius: 16px;       
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12); 
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cards-section:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Cada input dentro de las cards */
+.education {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.education label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #1a1a1a;
+  font-size: 15px;
+}
+
+.education input {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  transition: all 0.3s ease-in-out;
+  background-color: #fefefe;
+  font-family: 'Poppins', sans-serif; /* Aseguramos que el input también use la misma fuente */
+}
+
+.education input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 8px rgba(0, 123, 255, 0.35);
+  outline: none;
+}
+
+/* Botones dentro de la sección */
+.cards-section button {
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-right: 10px;
+  font-weight: 500;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  font-family: 'Poppins', sans-serif; /* Fuente de los botones */
+}
+
+/* Botón Add Education */
+.cards-section button[type="button"]:first-of-type {
+  background-color: #007bff;
+  color: white;
+}
+
+.cards-section button[type="button"]:first-of-type:hover {
+  background-color: #0056b3;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0, 123, 255, 0.3);
+}
+
+/* Botón Edit Education */
+.cards-section button[type="button"]:last-of-type {
+  background-color: #6c757d;
+  color: white;
+}
+
+.cards-section button[type="button"]:last-of-type:hover {
+  background-color: #495057;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(108, 117, 125, 0.3);
+}
+
+/* Efecto al presionar */
+.cards-section button:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+.hidden-generalinfo {
+  display: none;
+}
